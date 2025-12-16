@@ -10,7 +10,6 @@ This repository contains a complete **Statistics & Probability course project** 
 
 The project focuses on **data representation, descriptive statistics, probability theory, and inferential analysis**, making it suitable for both academic evaluation and portfolio presentation.
 
----
 
 ## 📁 Project Structure
 
@@ -34,146 +33,149 @@ The project focuses on **data representation, descriptive statistics, probabilit
 ├── SaP_Project_Report.pdf
 ├── LICENSE
 └── README.md
+```
 
----
 
-📄 Dataset Overview
+## 📄 Dataset Overview
 
-    Dataset: Student Performance Dataset
+- **Dataset**: Student Performance Dataset
 
-    Records: 800 students
+- **Records**: 800 students
 
-    Data Types: Mixed (Qualitative & Quantitative)
+- **Data Types**: Mixed (Qualitative & Quantitative)
 
-Variables Used
+### Variables Used
 
-    Qualitative: School Type, Extra Classes
+- **Qualitative**: School Type, Extra Classes
 
-    Quantitative: Final Grade, Study Hours, Attendance Rate
+- **Quantitative**: Final Grade, Study Hours, Attendance Rate
 
 The dataset is used to illustrate both descriptive and inferential statistical methods.
-📈 Statistical Concepts Implemented
-
+## 📈 Statistical Concepts Implemented
 ✔ Variables and Data Types
 ✔ Population vs Sample
 ✔ Data Representation
 
-    Bar Chart
+- Bar Chart
 
-    Compound Bar Chart
+- Compound Bar Chart
 
-    Histogram
+- Histogram
 
-    Frequency Polygon
+- Frequency Polygon
 
 ✔ Measures of Central Tendency
 
-    Mean
+- Mean
 
-    Median
+- Median
 
-    Mode
+- Mode
 
 ✔ Measures of Dispersion
 
-    Range
+-    Range
 
-    Variance
+-    Variance
 
-    Standard Deviation
+-    Standard Deviation
 
 ✔ Probability Theory
+
 ✔ Binomial Distribution
+
 ✔ Normal Distribution
+
 ✔ Confidence Interval (95%)
+
 ✔ Hypothesis Testing (One-sample t-test)
-🐍 Python Implementation
+## 🐍 Python Implementation
 
 All computations and visualizations are implemented in Python.
-Main Script
-
+#### Main Script
+```python
 project.py
+```
+#### Key Features
 
-Key Features
+-    Data loading and preprocessing
 
-    Data loading and preprocessing
+-    Graph generation and export
 
-    Graph generation and export
+-    Descriptive statistical analysis
 
-    Descriptive statistical analysis
+-    Probability modeling
 
-    Probability modeling
+-    Inferential testing with interpretation
 
-    Inferential testing with interpretation
-
-Generated graphs are stored in graphs_output/, while terminal outputs are preserved in terminal_outputs/.
-📊 Visualizations
+Generated graphs are stored in ```graphs_output/```, while terminal outputs are preserved in ```terminal_outputs/```.
+## 📊 Visualizations
 
 The project includes the following graphical representations:
 
-    Bar Chart (School Type Distribution)
+-    Bar Chart (School Type Distribution)
 
-    Compound Bar Chart (Average Grade by Category)
+-    Compound Bar Chart (Average Grade by Category)
 
-    Histogram (Final Grade Distribution)
+-    Histogram (Final Grade Distribution)
 
-    Frequency Polygon
+-    Frequency Polygon
 
-    Normal Distribution Curve
+-    Normal Distribution Curve
 
 These visualizations are included both in the repository and the final report.
-📑 Project Report
+## 📑 Project Report
 
 A complete, formatted report is available as:
-
+```text
 SaP_Project_Report.pdf
-
+```
 The report was written using LaTeX on Overleaf and includes:
 
-    Theoretical background
+-    Theoretical background
 
-    Numerical results
+-    Numerical results
 
-    Graph interpretations
+-    Graph interpretations
 
-    Statistical conclusions
+-    Statistical conclusions
 
-⚙️ Requirements
+## ⚙️ Requirements
 
 Install dependencies using:
-
+```bash
 pip install -r requirements.txt
-
+```
 Libraries Used
 
-    pandas
+-    pandas
 
-    numpy
+-    numpy
 
-    matplotlib
+-    matplotlib
 
-    scipy
+-   scipy
 
-▶️ Running the Project
+## ▶️ Running the Project
 
-    Clone the repository:
-
+1.Clone the repository:
+```bash
 git clone <repository-url>
 cd SaP-Project
-
-    (Optional) Activate the virtual environment:
-
+```
+2.(Optional) Activate the virtual environment:
+```bash
 source venv/bin/activate
-
-    Run the analysis:
-
+```
+3.Run the analysis:
+```bash
 python project.py
+```
+## 📜 License
 
-📜 License
+This project is licensed under the **MIT License** — see the ```LICENSE``` file for details.
+## 🎓 Academic Context
 
-This project is licensed under the MIT License — see the LICENSE file for details.
-🎓 Academic Context
-
-This project was developed as part of a Statistics & Probability course and is shared publicly for learning, reference, and portfolio purposes.
+This project was developed as part of a **Statistics & Probability** course and is shared publicly for **learning, reference, and portfolio purposes**.
 
 
